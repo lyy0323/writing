@@ -21,6 +21,11 @@ items:
     id: 64
     album: "寒碧温黄"
     cover: "/assets/imgs/cover/寒碧温黄.jpg"
+  - label: "透骨"
+    url: /tougu/
+    id: 76
+    album: "寒碧温黄"
+    cover: "/assets/imgs/cover/寒碧温黄.jpg"
   - label: "玉陨"
     url: /yuyun/
     id: 79
